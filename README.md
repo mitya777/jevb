@@ -494,7 +494,7 @@ from (see [.env.example](.env.example)). Shell variables win.
 | `JEVB_DF_PROJECT_ARN` · `JEVB_DEVICE_IDLE_MS` | Device Farm project · release an idle phone (3 min) |
 | `JEVB_APPIUM_URL` · `JEVB_APPIUM_UDID` | local Appium |
 | `ANTHROPIC_API_KEY` · `JEVB_LOCATE_MODEL` · `JEVB_TEXT_MODEL` · `JEVB_SCREEN_TEXT=off` | the Claude fallback for native apps (Sonnet locates unnamed controls; Haiku reads lagging screens) |
-| `JEV_MODEL` · `TYPESAFE_ENDPOINT` | Jev model (default `jev-latest`) · another Jev-compatible endpoint |
+| `JEV_MODEL` · `TYPESAFE_ENDPOINT` | Jev model (default `jev-1.16.0`) · another Jev-compatible endpoint |
 | `GH_TOKEN` / `GITHUB_TOKEN` | lets `jevb update` read releases while the repo is private (otherwise your `gh` login is used) |
 
 ## Cost and speed

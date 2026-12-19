@@ -4,7 +4,7 @@ import fs from 'node:fs'
 
 // Read per call, so tests can point jevb at a fake Jev (test/harness).
 const endpoint = () => process.env.TYPESAFE_ENDPOINT || 'https://api.typesafe.ai/v1/systemone'
-const model = () => process.env.JEV_MODEL || 'jev-latest'
+const model = () => process.env.JEV_MODEL || 'jev-1.16.0'
 
 export function apiKey() {
     if (!process.env.TYPESAFEAI_API_KEY && fs.existsSync('.env')) {

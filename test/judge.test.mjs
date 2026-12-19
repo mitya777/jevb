@@ -19,7 +19,7 @@ test('ask: sends model, bearer key, state and questions', async () => {
     await ask({ a: 1 }, { q: { type: 'noul', instructions: 'say "Hello"' } })
     const [r] = jev.requests
     assert.equal(r.auth, 'Bearer test-key')
-    assert.equal(r.model, 'jev-latest')
+    assert.equal(r.model, 'jev-1.16.0')
     assert.deepEqual(r.state, { a: 1 })
 })
 

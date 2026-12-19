@@ -1,5 +1,5 @@
 // Live calibration: the same fixture pages, judged by the REAL Jev. Catches
-// model drift (jevb calls `jev-latest`) and prompt regressions in judge.mjs
+// model drift (jevb calls `jev-1.16.0`) and prompt regressions in judge.mjs
 // that the fake Jev can't. Costs a few cents' worth of Jev requests.
 //
 //   npm run test:live            (needs TYPESAFEAI_API_KEY in env or ./.env)
